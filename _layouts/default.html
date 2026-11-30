@@ -4,12 +4,70 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title }} | {{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | strip }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+
+  {% assign is_en = false %}
+  {% if page.path contains 'en/' or page.lang == 'en' %}{% assign is_en = true %}{% endif %}
+
+  {% if is_en %}
+    <link rel="alternate" hreflang="en" href="{{ site.url }}{{ page.url }}">
+    <link rel="alternate" hreflang="ru" href="{{ site.url }}{{ page.url | replace: '/en/', '/' }}">
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url | replace: '/en/', '/' }}">
+  {% else %}
+    <link rel="alternate" hreflang="ru" href="{{ site.url }}{{ page.url }}">
+    <link rel="alternate" hreflang="en" href="{{ site.url }}/en{{ page.url }}">
+    <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ page.url }}">
+  {% endif %}
+
+  <meta property="og:title" content="{{ page.title }} | {{ site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | strip }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:image" content="{{ site.url }}{{ page.image | default: site.image }}">
+  <meta property="og:locale" content="{% if is_en %}en_US{% else %}ru_RU{% endif %}">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title }} | {{ site.title }}">
+  <meta name="twitter:description" content="{{ page.description | default: site.description | strip }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ page.image | default: site.image }}">
+
   <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Влад Корольков",
+    "alternateName": ["Vlad Korolkov", "Weelade"],
+    "url": "https://vladkorolkov-music.ru",
+    "image": "https://vladkorolkov-music.ru/images/avatar.jpg",
+    "jobTitle": "Jazz guitarist, composer, producer",
+    "description": "Джазовый гитарист и автор из Ростова-на-Дону. Альбом «Отзвуки», электронный проект Weelade, продюсер хора Виноград.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ростов-на-Дону",
+      "addressRegion": "Ростовская область",
+      "addressCountry": "RU"
+    },
+    "areaServed": "Ростов-на-Дону",
+    "sameAs": [
+      "https://vk.ru/vladislav_korolkov",
+      "https://www.instagram.com/vlad_korolkov/",
+      "https://t.me/vlad_korolkov",
+      "https://www.youtube.com/@vladislav3105",
+      "https://soundcloud.com/vkorolkov",
+      "https://open.spotify.com/search/Влад%20Корольков"
+    ],
+    "knowsAbout": ["Jazz", "Contemporary Jazz", "Electronic Music", "Drum and Bass", "Guitar", "Music Production"]
+  }
+  </script>
 </head>
 <body>
   <div class="wrapper">
     <header class="header">
-      <img class="photo" src="{{ '/images/avatar.jpg' | relative_url }}" alt="Vlad Korolkov" width="80" height="80">
+      <img class="photo" src="{{ '/images/avatar.jpg' | relative_url }}" alt="Влад Корольков — джазовый гитарист из Ростова-на-Дону" width="80" height="80">
       
       <div class="socials">
         <a href="mailto:korolkovjazz@yandex.ru" title="Email" aria-label="Email">
@@ -37,9 +95,6 @@
 
       <nav>
         <ul class="menu">
-          {% assign is_en = false %}
-          {% if page.path contains 'en/' or page.lang == 'en' %}{% assign is_en = true %}{% endif %}
-          
           {% if is_en %}
             <li><a href="{{ '/en/new-album.html' | relative_url }}">My Music</a></li>
             <li><a href="{{ '/en/' | relative_url }}">Tech Lead</a></li>
@@ -77,7 +132,7 @@
     </main>
 
     <footer class="footer">
-      <p>&copy; {{ site.time | date: "%Y" }} Vlad Korolkov</p>
+      <p>&copy; {{ site.time | date: "%Y" }} Vlad Korolkov. Джаз и электронная музыка из Ростова-на-Дону.</p>
     </footer>
   </div>
 </body>
