@@ -1,8 +1,11 @@
 title: Vlad Korolkov
-description: Music and more
+description: Влад Корольков — джазовый гитарист, автор и продюсер из Ростова-на-Дону. Альбом «Отзвуки», электронный проект Weelade, хор «Виноград», концерты в клубе Эссе.
 url: https://vladkorolkov-music.ru
 baseurl: ""
 markdown: kramdown
 theme: null
 plugins:
   - jekyll-feed
+lang: ru
+locale: ru_RU
+image: /images/avatar.jpg
