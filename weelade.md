@@ -1,14 +1,16 @@
 ---
 layout: default
-title: Weelade
+title: Weelade — электронная музыка
 lang: ru
+description: Weelade — электронный проект Влада Королькова. Drum'n'bass, экспериментальная электроника, релизы Building Materials, Diving In Microcosm, Duskwood.
+image: /images/weelade-live-cover.jpg
 ---
 
 # Weelade
 
 Под этим ником я создаю и выкладываю иногда электронную музыку.
 
-<img src="https://vladkorolkov-music.ru/images/weelade-live-cover.jpg" alt="Weelade — Building Materials" class="album-cover">
+<img src="https://vladkorolkov-music.ru/images/weelade-live-cover.jpg" alt="Weelade — Building Materials, электронная музыка Влада Королькова" class="album-cover">
 
 **Weelade — Building Materials** [2026]  
 Импровизационный микс проповеди священника и drum’n’bass от Photek.  

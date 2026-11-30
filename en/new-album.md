@@ -1,12 +1,14 @@
 ---
 layout: default
-title: New Album
+title: Otzvuki — New Album
 lang: en
+description: Otzvuki by Vlad Korolkov — contemporary jazz with post-rock elements, recorded live at Esse jazz club in Rostov-on-Don (2022). Guitar, saxophone, bass, drums.
+image: /images/album-cover-new.jpg
 ---
 
-# New Album
+# New Album Otzvuki
 
-<img src="https://vladkorolkov-music.ru/images/album-cover-new.jpg?v=2" alt="Otzvuki album cover" class="album-cover">
+<img src="https://vladkorolkov-music.ru/images/album-cover-new.jpg?v=2" alt="Otzvuki album cover — Vlad Korolkov jazz Rostov-on-Don" class="album-cover">
 
 This album has a long story. I started working on it back in 2020, but then COVID happened and the trip to record the album in Turkey was cancelled. Then the war began and I kind of “froze” creatively. The first thaw happened at the end of 2022, when I gathered the guys and we played a concert at Esse. At that concert I asked the sound engineer to record it. For the next few years that recording just sat in a drawer. By 2025 a lot had changed in my life, and one day I simply put on my headphones, went up to the attic of my house and sat down to mix that recording. All these years I was tormented by doubts — why, for whom… But a friend of mine once answered my question “who needs it anyway” with “you!”. Something clicked inside me and I firmly decided to release these pieces.
 
