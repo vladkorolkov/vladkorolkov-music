@@ -111,6 +111,8 @@ h2 {
 
 .socials svg {
   display: block;
+  width: 26px;
+  height: 26px;
 }
 
 .menu {
